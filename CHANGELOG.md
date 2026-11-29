@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [0.8.0] — 2026-11-29
+
 ### Added
 
 - `SelectionBox density="compact"` uses 8px vertical / 12px horizontal padding, Hanken bold 14px labels and no label/description gap. Default density is unchanged.

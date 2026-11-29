@@ -1,6 +1,6 @@
 {
   "name": "stxdesign-sandbox",
-  "version": "0.7.0",
+  "version": "0.8.0",
   "description": "StraitsX design system — tokens + React components, with Storybook.",
   "keywords": [
     "react",
