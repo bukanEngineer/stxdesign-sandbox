@@ -8,7 +8,7 @@ const meta: Meta<typeof Button> = {
   parameters: { layout: "centered" },
   argTypes: {
     variant: { control: "inline-radio", options: ["primary", "secondary", "tertiary", "destructive"] },
-    size: { control: "inline-radio", options: ["lg", "sm"] },
+    size: { control: "inline-radio", options: ["lg", "md", "sm"] },
     disabled: { control: "boolean" },
     children: { control: "text" },
   },
@@ -49,6 +49,7 @@ export const AllSizes: Story = {
   render: () => (
     <div style={{ display: "flex", gap: 12, alignItems: "center" }}>
       <Button size="lg">Large 48</Button>
+      <Button size="md">Medium 40</Button>
       <Button size="sm">Small 36</Button>
     </div>
   ),
