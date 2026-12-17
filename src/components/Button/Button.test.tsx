@@ -33,6 +33,11 @@ describe("Button", () => {
     expect(button).toHaveClass("btn--secondary", "btn--sm");
   });
 
+  it("applies the medium size class", () => {
+    render(<Button size="md">Export</Button>);
+    expect(screen.getByRole("button", { name: "Export" })).toHaveClass("btn--md");
+  });
+
   it("forwards ref to the button element", () => {
     const ref = React.createRef<HTMLButtonElement>();
     render(<Button ref={ref}>Go</Button>);
